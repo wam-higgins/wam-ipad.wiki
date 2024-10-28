@@ -16,18 +16,18 @@ Updating the information:
 * **The iPad simulator for desktops is accessed via ipad.html**
   * This opens a new window with index.html.  
   * You might want to "Zoom" this window to fit on your desktop.
-* **Top left space goes to display.html**
+* **Top left link goes to display.html**
   * The link image is displaycase.png and should be 1350px by 725 px.
   * This leads to the revolving display. Content TBD. 
-* **Top right space is bts.html**
+* **Top right link goes to bts.html**
   * The link image is bts.png and should be 1350px by 725 px.
   * This shows Behind the Scenes videos.  
   * Currently 4-up with next/previous page links at the bottom. Video dimensions are 1350 px wide by 800 px tall as the title is in the image, not below.
-* **Bottom left space is spotlight.html**
+* **Bottom left link goes to spotlight.html**
   * The link image is spotlight.png and should be 1350px by 725 px.
   * This shows object spotlight videos. 
   * Currently 4-up with next/previous page links at the bottom. Video dimensions are 1350 px wide by 800 px tall. 
-* **Bottom Right space is 3dmodels.html**
+* **Bottom Right link goes to 3dmodels.html**
   * The link image is 3dmodels.png and should be 1350px by 725 px.
   * This shows 3D models from Sketchfab. 
   * Currently 4-up with next/previous page links at the bottom. Embedded object dimensions are 1350 px wide by 800 px tall as the titles are in the image and not below.
