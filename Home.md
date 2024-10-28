@@ -11,7 +11,8 @@ Updating the information:
 ## Page info:
 * **The main page is index.html**
   * The main page and subsequent pages is a table.
-  * The four images should be 1350 px wide by 725 px tall. 
+  * The four images should be 1350 px wide by 725 px tall in order to accomodate the titles below.
+  * The title text below each of the four images is displayed at 48px or 3em. 
 * **The iPad simulator for desktops is accessed via ipad.html**
   * This opens a new window with index.html.  
   * You might want to "Zoom" this window to fit on your desktop.
