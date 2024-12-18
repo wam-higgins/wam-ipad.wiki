@@ -6,7 +6,8 @@ The initial page for desktop users is: https://bchabot.github.io/wam-ipad/ipad.h
 
 For the ipad itself, the default page should be https://bchabot.github.io/wam-ipad/index.html
 
-[updating](updating)
+[How to update the information on the iPad](updating)
+
 ## Page info:
 * **The main page is index.html**
   * The main page and subsequent pages is a table.
