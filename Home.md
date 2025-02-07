@@ -17,16 +17,16 @@ For the ipad itself, the default page should be https://bchabot.github.io/wam-ip
   * You might want to "Zoom" this window to fit on your desktop.
 * **Top left link goes to featured.html**
   * The link image is displaycase.png and should be 665 px wide by 370 px tall.
-  * This leads to the revolving display. Content TBD. 
+  * This leads to the revolving display. Content TBD. (Currently 4 YouTube videos)
 * **Top right link goes to bts.html**
   * The link image is bts.png and should be 665 px wide by 370  px tall
-  * This shows Behind the Scenes videos.  
+  * This shows Behind the Scenes videos.  (Currently testing.)
      * The BTS videos are in the videos/ folder and named BTS1.mp4 through BTS4.mp4
      * The clips of these are in the videos/ folder and named BTS1-clip.mp5 through BTS4-clip.mp4 
   * Currently 4-up with next/previous page links (provides by the kiosk software) at the bottom. Video dimensions are 665 px wide by 370 px tall as the title is in the image, not below.
 * **Bottom left link goes to spotlight.html**
   * The link image is spotlight.png and should be 665 px wide by 370 px tall.
-  * This shows object spotlight videos.
+  * This shows object spotlight videos. (Currently testing w/ YouTube videos)
      * The Spotlight videos are in the videos/ folder and named SPOT1.mp4 through SPOT4.mp4
      * The clips of these are in the videos/ folder and named SPOT1-clip.mp5 through SPOT4-clip.mp4 
   * Currently 4-up with next/previous page links (provides by the kiosk software) at the bottom. Video dimensions are 665 px wide by 370 px tall as the title is in the image, not below.
