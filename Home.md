@@ -21,12 +21,18 @@ For the ipad itself, the default page should be https://bchabot.github.io/wam-ip
 * **Top right link goes to bts.html**
   * The link image is bts.png and should be 665 px wide by 380 px tall
   * This shows Behind the Scenes videos.  
-  * Currently 4-up with next/previous page links at the bottom. Video dimensions are 665 px wide by 380 px tall as the title is in the image, not below.
+     * The BTS videos are in the videos/ folder and named BTS1.mp4 through BTS4.mp4
+     * The clips of these are in the videos/ folder and named BTS1-clip.mp5 through BTS4-clip.mp4 
+  * Currently 4-up with next/previous page links (provides by the kiosk software) at the bottom. Video dimensions are 665 px wide by 380 px tall as the title is in the image, not below.
 * **Bottom left link goes to spotlight.html**
   * The link image is spotlight.png and should be 665 px wide by 380 px tall.
-  * This shows object spotlight videos. 
-  * Currently 4-up with next/previous page links at the bottom. Video dimensions are 665 px wide by 380 px tall. 
+  * This shows object spotlight videos.
+     * The Spotlight videos are in the videos/ folder and named SPOT1.mp4 through SPOT4.mp4
+     * The clips of these are in the videos/ folder and named SPOT1-clip.mp5 through SPOT4-clip.mp4 
+  * Currently 4-up with next/previous page links (provides by the kiosk software) at the bottom. Video dimensions are 665 px wide by 380 px tall as the title is in the image, not below.
 * **Bottom Right link goes to 3dmodels.html**
   * The link image is 3dmodels.png and should be 665 px wide by 380 px tall.
-  * This shows 3D models from Sketchfab. 
-  * Currently 4-up with next/previous page links at the bottom. Embedded object dimensions are 665 px wide by 380 px tall as the titles are in the image and not below.
+  * This shows 3D models (temporarily from Sketchfab.)
+     * (Future) The 3D videos are in the videos/ folder and named 3D1.mp4 through 2D4.mp4
+     * (Future) The clips of these are in the videos/ folder and named 3D1-clip.mp5 through 3D4-clip.mp4 
+  * Currently 4-up with next/previous page links (provides by the kiosk software) at the bottom. Video dimensions are 665 px wide by 380 px tall as the title is in the image, not below.
