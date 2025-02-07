@@ -26,7 +26,7 @@ These settings will allow the iPad to sync with the files on this GitHub reposit
 
 1. Log in to GitHub.
 2. Go to the main [wam-ipad project page](https://github.com/bchabot/wam-ipad)
-3. Create a new branch for your changes
+3. [Create a new branch for your changes](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository)
 4. Change to that branch.
 5. Make all your changes in your new branch. 
 6. Edit localversion.xml and change the integer to one more than you see there. This will tell the iPad to update. 
