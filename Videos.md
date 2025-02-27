@@ -1,5 +1,7 @@
 Videos for the iPad interface
 
+In each page, there is a title that displays under the video. That will need to be edited in the HTML. 
+
 On the main home page, are 3 sections: Featured, "Behind the Scenes" "Spotlight", and "3D Models".
 
 At the moment, feature1.mp4 is linked from the Featured quarter (Upper left).
