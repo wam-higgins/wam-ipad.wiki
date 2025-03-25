@@ -4,7 +4,7 @@ These settings will allow the iPad to sync with the files on this GitHub reposit
 2. Install Kiosk Pro Plus
 3. Kiosk Pro Plus settings:
     1. Homepage: wam-ipad-main/index.html
-    2. Screensaver: Spanish%20Ceiling_Horizontal_DRAFT.mp4
+    2. Screensaver: `wam-ipad-videos/screensaver.mp4`
     3. Image Duration: 5 seconds
     4. Image fade: 1 second
     5. Display Section: All off
@@ -15,11 +15,11 @@ These settings will allow the iPad to sync with the files on this GitHub reposit
         1. Pinch to Zoom: Always Allow
     7. Content Refresh: 30 seconds
     8. Pause Idle Timer while Media is Playing: On
-    9. Remote Update of Local Files (IMPORTANT!)
+    9. **Remote Update of Local Files (IMPORTANT!)**
          1. Enable Remote Update of Local Files: ON
          2. Update Period (Minutes): 1. (1 for testing, higher for production.)
          3. Version XML File Location: https://raw.githubusercontent.com/wam-higgins/wam-ipad/refs/heads/main/localversion.xml
-    4. Connect iPad to the internet and run Kiosk Pro Plus in view mode. Allow sync to complete.
+    4. Connect iPad to the internet and run Kiosk Pro Plus in view mode. Allow sync to complete. There is no clear indication on the iPad when this happens..... I wish there was a way around this.
 
 
 # Procedures for updating the iPad at WAM 
