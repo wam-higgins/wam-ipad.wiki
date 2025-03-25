@@ -18,7 +18,7 @@ These settings will allow the iPad to sync with the files on this GitHub reposit
     9. Remote Update of Local Files (IMPORTANT!)
          1. Enable Remote Update of Local Files: ON
          2. Update Period (Minutes): 1. (1 for testing, higher for production.)
-         3. Version XML File Location: https://bchabot.github.io/wam-ipad/localversion.xml OR https://raw.githubusercontent.com/bchabot/wam-ipad/refs/heads/main/localversion.xml
+         3. Version XML File Location: https://raw.githubusercontent.com/wam-higgins/wam-ipad/refs/heads/main/localversion.xml
     4. Connect iPad to the internet and run Kiosk Pro Plus in view mode. Allow sync to complete.
 
 
